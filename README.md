@@ -11,13 +11,13 @@ End-to-end B2B customer intelligence and machine learning pipeline for churn pre
 - **Churn Prediction:** Develop machine learning models to identify customers at risk of churning and support proactive retention strategies.
 - **Interactive Analytics:** Publish customer intelligence metrics and model outputs in Looker Studio for accessible stakeholder reporting.
 
-## Dataset Source
+## Dataset
 
 - **Name:** [Online Retail II — UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/datasets/online+retail+II)
 - **Period:** December 1, 2009 – December 9, 2011 (`Year 2009-2010` and `Year 2010-2011` sheets)
 - **Size:** 1,067,371 transaction rows (approx. 43.5 MB, `.xlsx`)
 - **Context:** Real transactional data from a UK-based, registered non-store online retailer selling unique all-occasion giftware. Many customers are wholesalers, making it well suited for B2B customer analytics.
-- **Key Schema Fields:** `InvoiceNo` (prefix `C` indicates cancellations/returns), `StockCode`, `Description`, `Quantity`, `InvoiceDate`, `UnitPrice` (GBP), `CustomerID`, and `Country`.
+- **Key Schema Fields:** `invoice` (prefix `C` indicates cancellations/returns), `stock_code`, `description`, `quantity`, `invoice_date`, `price` (GBP), `customer_if`, and `country`.
 - **License & Citation:** Creative Commons Attribution 4.0 International (CC BY 4.0).
   - Chen, D. (2012). *Online Retail II* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5CG6D
 
