@@ -36,7 +36,7 @@ End-to-end B2B customer intelligence and machine learning pipeline for churn pre
 
 - [x] Define project scope, objectives, and dataset selection
 - [ ] Complete modular data cleaning and validation scripts orchestrated via Airflow DAG
-- [ ] Load curated datasets into Google BigQuery (`online_retail_project`)
+- [x] Load curated datasets into Google BigQuery (`online_retail_ii`)
 - [ ] Feature engineering, customer segmentation, and churn prediction modeling
 - [ ] Build and publish Looker Studio dashboard
 - [ ] Finalize documentation, model evaluation metrics, and usage instructions
